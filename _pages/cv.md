@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Extended version of the CV [here](/files/CV_Elena_Bachini.pdf) (last update: September, 2026)
+Extended version of the CV [here](/files/CV_Elena_Bachini.pdf) (last update: December, 2026)
 
 ## Education
 * 2020 - Ph.D in Computational Mathematics, University of Padua, Italy 
